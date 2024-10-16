@@ -6,7 +6,7 @@
 
 https://github.com/JoeDog/siege
 
-#### Setup
+Setup
 
 ```
 $ wget http://download.joedog.org/siege/siege-latest.tar.gz
@@ -21,7 +21,7 @@ parser = false
 $
 ```
 
-#### Run
+Run
 
 Send 50x10 requests without random delay.
 
