@@ -28,3 +28,13 @@ Send 50x10 requests without random delay.
 ```
 $ siege -b -c 50 -r 10 --header 'X-Custom-Header: value' http://example.com/path/to/page.html 
 ```
+
+URLs from a file.
+
+```
+$ siege -b -c 100 -r 200 --header="Authorization: Basic YWRtaW46YWRtaW4=" --file urls.txt
+** SIEGE 4.1.6
+** Preparing 100 concurrent users for battle.
+The server is now under siege...
+
+```
