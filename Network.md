@@ -1,5 +1,12 @@
 # Network
 
+### IP Address
+
+### AWS
+
+curl https://checkip.amazonaws.com/
+
+
 ## HTTP
 
 ### httpstat.us
