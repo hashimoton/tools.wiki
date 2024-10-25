@@ -2,7 +2,7 @@
 
 ## ASCII
 
-
+https://en.wikipedia.org/wiki/ASCII
 
 ## Unicode
 
@@ -21,13 +21,20 @@ https://emojipedia.org/
 
 https://charlottebuff.com/unicode/misc/rejected-emoji-proposals/
 
-#### Wikipedia
-
-https://en.wikipedia.org/wiki/Unicode
-
-
 ### Special Characters
 
 #### Invisible Characters
 
 https://invisible-characters.com/
+
+### Guides
+
+#### Wikipedia
+
+https://en.wikipedia.org/wiki/Unicode
+
+#### Gigazine
+
+https://gigazine.net/news/20231005-unicode/
+
+
