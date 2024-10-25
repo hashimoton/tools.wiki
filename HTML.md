@@ -21,3 +21,10 @@ Japanese: https://momdo.github.io/html/
 #### W3C standards and drafts
 
 https://www.w3.org/TR/
+
+#### Translations
+
+https://www.w3.org/Translations/
+
+#### CSS Specifications
+https://www.w3.org/Style/CSS/current-work
