@@ -9,8 +9,9 @@
 
 https://ja.manpages.org/csplit
 
+Split longlong.log to log00 to logNN by regex pattern
 ```
-$  csplit -z -f longlong.log '/regex pattern/' '{*}'
+$  csplit -z -f log longlong.log '/regex pattern/' '{*}'
 ```
 
 ## Data Formats
