@@ -3,8 +3,12 @@
 
 ## Unix Commands
 
+### Split file
 
 
+```
+$  csplit -z -f longlong.log '/keyword for splitting/' '{*}'
+```
 
 ## Data Formats
 
