@@ -27,6 +27,12 @@ https://charlottebuff.com/unicode/misc/rejected-emoji-proposals/
 
 https://invisible-characters.com/
 
+#### Regex
+
+Unicode categories like \P{L}.
+
+https://www.regular-expressions.info/unicode.html
+
 ### Guides
 
 #### Wikipedia
