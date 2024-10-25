@@ -11,6 +11,10 @@
 
 ### Japan
 
+#### 全国地方公共団体コード
+
+https://www.soumu.go.jp/denshijiti/code.html
+
 #### Normalize
 
 https://github.com/geolonia/normalize-japanese-addresses
