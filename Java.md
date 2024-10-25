@@ -10,10 +10,18 @@ https://www.oracle.com/jp/java/technologies/downloads/
 
 ## Threads
 
+### Thread dump analysis
+
+#### FastThread
+
+https://fastthread.io/
+
 
 ## Heap
 
 ### GC log
+
+#### JVM Options
 
 Java8-
 ```
@@ -34,3 +42,7 @@ https://gceasy.io/
 #### Eclipse Memory Analyze (MAT)
 
 https://eclipse.dev/mat/
+
+#### HeapHero
+
+https://heaphero.io/
