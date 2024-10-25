@@ -15,6 +15,12 @@
 
 https://github.com/geolonia/normalize-japanese-addresses
 
+## Data Set
+
+#### e-Govデータポータル
+
+https://data.e-gov.go.jp/info/ja
+
 ## Earthquake
 
 ### Earthquake Map
