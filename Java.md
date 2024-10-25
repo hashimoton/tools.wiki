@@ -15,6 +15,16 @@ https://www.oracle.com/jp/java/technologies/downloads/
 
 ### GC log
 
+Java8-
+```
+-XX:+PrintGCDetails -XX:+PrintGCDateStamps -Xloggc:
+```
+
+Java9+
+```
+-Xlog:gc*:file=<file-path>
+```
+
 #### GCEasy
 
 https://gceasy.io/
