@@ -5,9 +5,12 @@
 
 ### Split file
 
+#### csplit
+
+https://ja.manpages.org/csplit
 
 ```
-$  csplit -z -f longlong.log '/keyword for splitting/' '{*}'
+$  csplit -z -f longlong.log '/regex pattern/' '{*}'
 ```
 
 ## Data Formats
