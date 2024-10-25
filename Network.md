@@ -76,3 +76,15 @@ func main() {
 ### DNS Propagation Checker
 
 https://www.whatsmydns.net/
+
+
+## Protocol
+
+#### RFC1958 Architectural Principles of the Internet
+
+https://www.ietf.org/rfc/rfc1958.txt
+>   3.9 Be strict when sending and tolerant when receiving.
+>   Implementations must follow specifications precisely when sending to
+>   the network, and tolerate faulty input from the network. When in
+>   doubt, discard faulty input silently, without returning an error
+>   message unless this is required by the specification.
