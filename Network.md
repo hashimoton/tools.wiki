@@ -1,5 +1,12 @@
 # Network
 
+## HTTP Request
+
+### h2c - headers to curl
+
+https://curl.se/h2c/
+
+
 ## IP Address
 
 ### AWS
