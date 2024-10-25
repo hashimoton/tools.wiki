@@ -16,3 +16,8 @@ https://jqlang.github.io/jq/manual/
 
 https://miller.readthedocs.io/en/latest/10min/
 
+#### XML、JSON、YAML変換などに便利なツールまとめ
+
+https://qiita.com/YutoYasunaga/items/c9d71438264aecfdfa9a
+
+
