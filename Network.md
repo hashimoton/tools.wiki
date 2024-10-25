@@ -7,12 +7,69 @@
 curl https://checkip.amazonaws.com/
 
 
-## HTTP
+## Dummy Response
 
 ### httpstat.us
 
 https://httpstat.us/
+https://github.com/aaronpowell/httpstatus
 
+```
+$ curl -I http://httpstat.us/400
+```
+
+## Proxy
+
+### Charles
+
+https://www.charlesproxy.com/
+
+### Fiddler
+
+https://www.telerik.com/fiddler
+
+### goproxy
+
+https://github.com/elazarl/goproxy
+
+Responds with 400 for a specific URL.
+
+demoproxy.go
+```
+package main
+ 
+import (
+        "flag"
+        "github.com/elazarl/goproxy"
+        "log"
+        "net/http"
+        "regexp"
+)
+ 
+func sorry(r *http.Request, ctx *goproxy.ProxyCtx) (*http.Request, *http.Response) {
+        log.Print("Sorry! 400 Bad Request!!")
+        response := goproxy.NewResponse(r, "text/html", 400,
+`<html>
+<body>
+<h1>Sorry! 400 Bad Request!!</h1>
+</body>
+</html>`)
+        return r, response
+}
+ 
+func main() {
+        verbose := flag.Bool("v", false, "Responds with 400 for a specific URL.")
+        addr := flag.String("addr", ":8080", "proxy listen address")
+        flag.Parse()
+        proxy := goproxy.NewProxyHttpServer()
+        proxy.Verbose = *verbose
+ 
+        url := regexp.MustCompile(`/path/of/bad/request`)
+        proxy.OnRequest(goproxy.UrlMatches(url)).DoFunc(sorry)
+ 
+        log.Fatal(http.ListenAndServe(*addr, proxy))
+}
+```
 
 ## DNS
 
