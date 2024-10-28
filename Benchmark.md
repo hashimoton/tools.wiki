@@ -2,6 +2,15 @@
 
 ## Access generators
 
+
+### Apache Bench
+
+100*10000 access to an authentication required page
+
+```
+$ ab -c 100 -n 10000 -A user:pasword http://localhost/path/to/page.html
+```
+
 ### Siege
 
 https://github.com/JoeDog/siege
