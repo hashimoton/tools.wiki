@@ -12,3 +12,30 @@ https://userjs.up.seesaa.net/js/bookmarklet.html
 #### HAR Analyzer
 
 https://toolbox.googleapps.com/apps/har_analyzer/
+
+## Profiles
+
+### Shortcuts
+
+In order to avoid cache/cookie problem during testing with browsers, create shortcuts with different paths for profile data like:
+
+C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" --incognito --user-data-dir="C:\Users\nhashimo\etc\profiles\chrome1"
+C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" --incognito --user-data-dir="C:\Users\nhashimo\etc\profiles\chrome2"
+C:\tools\internet\firefox\firefox.exe -no-remote -profile "C:\Users\nhashimo\etc\profiles\firefox1"
+C:\tools\internet\firefox\firefox.exe -no-remote -profile "C:\Users\nhashimo\etc\profiles\firefox2"
+
+When you want to have a fresh browser, delete existing profile folder or create another shortcut with a new path for profile.
+The profile folder is a snapshot of your activity on the browser (e.g. cookie for a certain user). This is useful for performing user dependent feature of web apps.
+
+For chrome, "--incognito" specifies the secret mode. If you don't want the secret mode, just remove the option.
+For firefox, add "-no-remote" option to your daily-use shortcut, too. With this option, the frequency of all browser process hang decreases (experience tells).
+
+### References
+
+#### Chrome
+
+https://chromium.googlesource.com/chromium/src/+/master/docs/user_data_dir.md
+
+#### Firefox
+
+https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Multiple_profiles
