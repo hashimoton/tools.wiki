@@ -1,9 +1,11 @@
-# Benchmark
+# Testing
 
-## Access generators
+## Benchmark
+
+### Load Test
 
 
-### Apache Bench
+#### Apache Bench
 
 100*10000 access to an authentication required page
 
@@ -11,7 +13,7 @@
 $ ab -c 100 -n 10000 -A user:pasword http://localhost/path/to/page.html
 ```
 
-### Siege
+#### Siege
 
 https://github.com/JoeDog/siege
 
@@ -47,3 +49,15 @@ $ siege -b -c 100 -r 200 --header="Authorization: Basic abc..." --file urls.txt
 The server is now under siege...
 
 ```
+
+## Writing Tests
+
+### Gherkin
+
+#### Gherkin Reference
+
+https://cucumber.io/docs/gherkin/reference/
+
+#### Guide
+
+https://zenn.dev/jyoppomu/articles/4bd0ddfc75545b
