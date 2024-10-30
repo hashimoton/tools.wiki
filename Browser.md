@@ -42,4 +42,6 @@ https://chromium.googlesource.com/chromium/src/+/master/docs/user_data_dir.md
 
 #### Firefox
 
-https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Multiple_profiles
+https://support.mozilla.org/en-US/kb/profiles-where-firefox-stores-user-data
+
+https://wiki.mozilla.org/Firefox/CommandLineOptions
