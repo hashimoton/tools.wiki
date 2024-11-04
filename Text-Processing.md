@@ -14,6 +14,14 @@ Split longlong.log to log00 to logNN by regex pattern
 $  csplit -z -f log longlong.log '/regex pattern/' '{*}'
 ```
 
+
+## Natural Language
+
+### Noun extraction
+
+https://github.com/dereckson/extract-proper-nouns/blob/master/extract-proper-nouns
+
+
 ## Data Formats
 
 #### jq
