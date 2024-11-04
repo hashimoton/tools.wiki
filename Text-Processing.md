@@ -21,6 +21,9 @@ $  csplit -z -f log longlong.log '/regex pattern/' '{*}'
 
 https://github.com/dereckson/extract-proper-nouns/blob/master/extract-proper-nouns
 
+### POS Tagger
+
+https://winkjs.org/wink-pos-tagger/
 
 ## Data Formats
 
