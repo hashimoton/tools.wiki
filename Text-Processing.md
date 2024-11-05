@@ -21,9 +21,13 @@ $  csplit -z -f log longlong.log '/regex pattern/' '{*}'
 
 https://github.com/dereckson/extract-proper-nouns/blob/master/extract-proper-nouns
 
-### POS Tagger
+#### POS Tagger
 
 https://winkjs.org/wink-pos-tagger/
+
+#### Parts of Speech
+
+https://www.npmjs.com/package/parts-of-speech
 
 ## Data Formats
 
