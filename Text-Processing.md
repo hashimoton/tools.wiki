@@ -39,5 +39,6 @@ https://miller.readthedocs.io/en/latest/10min/
 
 https://qiita.com/YutoYasunaga/items/c9d71438264aecfdfa9a
 
-#### AST grep
+#### ast-grep VS Code
+
 https://zenn.dev/hd_nvim/articles/e49ef2c812ae8d
