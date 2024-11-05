@@ -45,3 +45,5 @@ https://chromium.googlesource.com/chromium/src/+/master/docs/user_data_dir.md
 https://support.mozilla.org/en-US/kb/profiles-where-firefox-stores-user-data
 
 https://wiki.mozilla.org/Firefox/CommandLineOptions
+
+https://developer.mozilla.org/ja/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria
