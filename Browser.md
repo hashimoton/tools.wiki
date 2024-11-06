@@ -9,9 +9,24 @@ https://userjs.up.seesaa.net/js/bookmarklet.html
 
 ## HAR
 
+#### Chrome DevTools > Network Panel
+
+https://developer.chrome.com/docs/devtools/network/overview?hl=ja
+
 #### HAR Analyzer
 
 https://toolbox.googleapps.com/apps/har_analyzer/
+
+### HAR Adaptors
+
+http://www.softwareishard.com/blog/har-adopters/
+
+#### HAR 1.2 Spec
+
+http://www.softwareishard.com/blog/har-12-spec/
+
+
+
 
 ## Profiles
 
