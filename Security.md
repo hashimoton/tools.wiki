@@ -4,6 +4,9 @@
 
 ### OAuth
 
+#### 入門
+https://logmi.jp/main/technology/325886
+
 #### OAuth vs OpenID
 
 https://www.sakimura.org/2023/06/1087/
