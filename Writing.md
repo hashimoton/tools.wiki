@@ -6,6 +6,10 @@
 
 # Proofreading
 
+#### テキスト校正くん
+
+https://marketplace.visualstudio.com/items?itemName=ICS.japanese-proofreading
+
 # Guides
 
 ### ツール紹介
