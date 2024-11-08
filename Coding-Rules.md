@@ -18,6 +18,6 @@ https://github.com/open-feature
 
 https://qiita.com/misuken/items/19f9f603ab165e228fe1
 
-### Package by rule
+### Package by feature
 
 https://zenn.dev/misuken/articles/bdd33790ed4cd0
