@@ -95,3 +95,7 @@ https://www.ietf.org/rfc/rfc1958.txt
 >   the network, and tolerate faulty input from the network. When in
 >   doubt, discard faulty input silently, without returning an error
 >   message unless this is required by the specification.
+
+
+## Guides
+https://www.janog.gr.jp/meeting/janog54/wp-content/uploads/2024/06/janog54-showint-tsuchiya.pdf
