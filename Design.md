@@ -16,7 +16,10 @@ https://developer.apple.com/design/human-interface-guidelines
 https://spectrum.adobe.com/
 
 
-## Examples
+## Vocabulary / Dictionary
+
+
+## Showcases
 
 ### Dribble
 
