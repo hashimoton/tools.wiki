@@ -10,7 +10,13 @@ https://semver.org/spec/v2.0.0.html
 
 ### Feature Flag
 
+#### Guide
+
+https://featureflags.io/feature-flags/
+
 #### OpenFeature
+
+https://github.com/open-feature
 
 ### Coding Patterns
 
@@ -18,8 +24,6 @@ https://semver.org/spec/v2.0.0.html
 
 https://en.wikipedia.org/wiki/Null_object_pattern
 
-
-https://github.com/open-feature
 
 ## Architecture
 
