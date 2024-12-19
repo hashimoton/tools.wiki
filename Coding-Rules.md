@@ -1,18 +1,39 @@
 # Coding Rules
 
-## Versioning
+## Techniques
+
+### Versioning
 
 #### Semantic Versioning
 
 https://semver.org/spec/v2.0.0.html
 
-## Feature Flag
+### Feature Flag
 
 #### OpenFeature
+
+### Coding Patterns
+
+#### Null Object Pattern
+
+https://en.wikipedia.org/wiki/Null_object_pattern
+
 
 https://github.com/open-feature
 
 ## Architecture
+
+### Unix Philosophy
+
+#### Wikipedia
+
+https://en.wikipedia.org/wiki/Unix_philosophy
+
+### KISS Principle
+
+#### Wikipedia
+
+https://en.wikipedia.org/wiki/KISS_principle
 
 ### BCD Design
 
