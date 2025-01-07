@@ -84,6 +84,34 @@ func main() {
 
 https://www.whatsmydns.net/
 
+### Whois
+
+#### JPRS
+
+https://whois.jprs.jp/
+
+#### CMAN
+ 
+https://www.cman.jp/network/support/ip.html
+
+##### Sakura Internet
+
+https://domain.sakura.ad.jp/whois/
+
+#### ICANN
+
+https://lookup.icann.org/en
+
+#### Who.is
+
+https://who.is/
+
+#### Linux command
+
+```
+# dnf install whois
+# whois example.com
+```
 
 ## Protocol
 
