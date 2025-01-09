@@ -27,6 +27,10 @@ New features:
        Cryptographic Techniques and E-Commerce (CrypTEC '99)
    http://sparrow.ece.cmu.edu/~adrian/projects/validation/validation.pdf
 
+#### C implementation
+
+https://github.com/lfam/randomart
+
 #### Python implementation
 
 https://github.com/ansemjo/randomart
