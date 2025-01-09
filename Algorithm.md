@@ -3,6 +3,8 @@
 
 ## Visualization
 
+### Randomart
+
 #### OpenSSH 5.1 release notes
 
 http://lists.mindrot.org/pipermail/openssh-unix-dev/2008-July/026693.html
@@ -24,8 +26,6 @@ New features:
        Security", Perrig A. and Song D., 1999, International Workshop on
        Cryptographic Techniques and E-Commerce (CrypTEC '99)
    http://sparrow.ece.cmu.edu/~adrian/projects/validation/validation.pdf
-
-### Randomart (ssh-keygen)
 
 #### Python implementation
 
