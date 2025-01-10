@@ -1,8 +1,15 @@
 # Storage
 
-## Network Storage
+## Network Storages
+
+### OneDrive
+
+#### onedrive-cli
+
+https://github.com/lionello/onedrive-cli
 
 ### NextCloud
+
 
 #### Guides
 
