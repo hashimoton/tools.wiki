@@ -46,3 +46,12 @@ https://eclipse.dev/mat/
 #### HeapHero
 
 https://heaphero.io/
+
+## Build
+
+### Maven
+
+https://maven.apache.org/guides/mini/guide-encryption.html
+
+https://www.sonatype.com/blog/2009/10/maven-tips-and-tricks-encrypting-passwords
+
