@@ -24,4 +24,12 @@ $ export -n PARAM1
 $
 $ env | grep PARAM1
 $
+$ echo $PARAM1
+value1
+$
+$ unset PARAM1
+$
+$ echo $PARAM1
+
+$
 ```
