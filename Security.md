@@ -30,10 +30,12 @@ https://www.netone.co.jp/media/detail/20230323-02/
 #### サーバーが対応しているTLSバージョンの確認
 
 https://www.ipa.go.jp/security/crypto/guideline/gmcbt80000005ufv-att/tls_server_config_20240617.pdf
+```
 7.3. openssl コマンドを用いた確認方法
 TLS1.3 での鍵交換で使用されるグループの確認方法
 （実行例）
 openssl s_client -tls1_3 -connect example.jp:443
+```
 
 #### 確認例
 
