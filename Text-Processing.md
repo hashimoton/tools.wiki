@@ -22,6 +22,13 @@ $ echo '1 "2 3" 4 "5 67 8" "9"' | ruby -r shellwords -ne 'f=Shellwords.split($_)
 $
 ```
 
+#### Extract specified fields, treating quoted sections as single elements
+
+```
+$ echo '1 "2 3" 4 "5 67 8" "9"' | awk -v FPAT='([^ ]+)|(\"[^\"]+\")' '{print $3, $5}'
+4 "9"
+```
+
 ## Natural Language
 
 ### Noun extraction
