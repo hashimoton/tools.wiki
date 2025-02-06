@@ -14,6 +14,13 @@ Split longlong.log to log00 to logNN by regex pattern
 $  csplit -z -f log longlong.log '/regex pattern/' '{*}'
 ```
 
+#### Split a string into an array, treating quoted sections as single elements
+
+```
+$ echo '1 "2 3" 4 "5 67 8" "9"' | ruby -r shellwords -ne 'f=Shellwords.split($_); p f'
+["1", "2 3", "4", "5 67 8", "9"]
+$
+```
 
 ## Natural Language
 
