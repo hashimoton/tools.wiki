@@ -33,3 +33,17 @@ $ echo $PARAM1
 
 $
 ```
+
+## 
+
+### GNU Parallel
+
+https://www.gnu.org/software/parallel/
+
+### Send 100 requests in parallel
+
+```
+$ echo 'curl http://localhost/path/to/page' > curl.txt
+$ for i in {1..100}; do cat curl.txt ; done | parallel -P 100
+```
+
