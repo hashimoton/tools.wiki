@@ -6,6 +6,19 @@
 
 https://github.com/vlsi/ksar
 
+## CPU
+
+```
+$ cat /proc/cpuinfo
+```
+
+```
+$ nproc
+4
+```
+
+
+
 ## Logging
 
 ### Guides
