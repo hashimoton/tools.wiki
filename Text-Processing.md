@@ -14,6 +14,26 @@ Split longlong.log to log00 to logNN by regex pattern
 $  csplit -z -f log longlong.log '/regex pattern/' '{*}'
 ```
 
+### Generate text of a pattern
+
+### Long text
+
+```
+$ printf 'a%.0s' {1..100}
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa$
+
+$ url='http://localhost/'$(printf 'a%.0s' {1..100})
+$
+$ echo $url
+http://localhost/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+$
+```
+
+
+#### 
+
+### Structured data
+
 #### Split a string into an array, treating quoted sections as single elements
 
 ```
