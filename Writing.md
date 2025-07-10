@@ -22,3 +22,13 @@ https://blog.ayako-m.work/entry/2022/09/26/191500
 
 https://blog.hatenablog.com/entry/2022/10/31/180000
 
+# References
+
+### 文化庁 国語施策
+
+https://www.bunka.go.jp/seisaku/kokugo_nihongo/kokugo_shisaku/
+
+### JTF日本語標準スタイルガイド(翻訳用)
+
+https://www.jtf.jp/pdf/jtf_style_guide.pdf
+
