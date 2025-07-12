@@ -6,7 +6,7 @@
 
 https://www.dotkam.com/2007/05/07/the-seven-stages-of-expertise-in-software-engineering/
 
-The original URL no longer available as of July 2025.
+The original URL where Meilir Page-Jones wrote for Wayland Systems Inc. no longer available as of July 2025.
 
 #### 発達の最近接領域
 
