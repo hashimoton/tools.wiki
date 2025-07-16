@@ -4,9 +4,16 @@
 
 #### The Seven Stages of Expertise in Software Engineering
 
-https://www.dotkam.com/2007/05/07/the-seven-stages-of-expertise-in-software-engineering/
+https://web.archive.org/web/20161130210743/http://www.wayland-informatics.com/The%20Seven%20Stages%20of%20Expertise%20in%20Software.htm
 
 The original URL where Meilir Page-Jones wrote for Wayland Systems Inc. no longer available as of July 2025.
+
+https://www.dotkam.com/2007/05/07/the-seven-stages-of-expertise-in-software-engineering/
+
+
+#### ＳＰＩとソフトウェア技術者のスキルアップ
+
+https://www.jaspic.org/event/2003/SepgJapan/5Panel-Shimizu.pdf
 
 #### 発達の最近接領域
 
