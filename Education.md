@@ -10,6 +10,11 @@ The original URL where Meilir Page-Jones wrote for Wayland Systems Inc. no longe
 
 https://www.dotkam.com/2007/05/07/the-seven-stages-of-expertise-in-software-engineering/
 
+Stuart E. Dreyfus & Hubert L. Dreyfus 1980
+
+### Five-Stage Model of the Mental Activities Involved in Directed Skill Acquisition
+
+https://apps.dtic.mil/sti/pdfs/ADA084551.pdf
 
 #### ＳＰＩとソフトウェア技術者のスキルアップ
 
