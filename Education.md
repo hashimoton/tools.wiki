@@ -20,6 +20,10 @@ https://apps.dtic.mil/sti/pdfs/ADA084551.pdf
 
 https://www.jaspic.org/event/2003/SepgJapan/5Panel-Shimizu.pdf
 
+#### IT Support Levels Clearly Explained: L1, L2, L3 & More
+
+https://www.bmc.com/blogs/support-levels-level-1-level-2-level-3/
+
 #### 発達の最近接領域
 
 https://ja.wikipedia.org/wiki/%E7%99%BA%E9%81%94%E3%81%AE%E6%9C%80%E8%BF%91%E6%8E%A5%E9%A0%98%E5%9F%9F
