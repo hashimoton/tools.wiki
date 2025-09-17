@@ -124,6 +124,12 @@ https://www.ietf.org/rfc/rfc1958.txt
 >   doubt, discard faulty input silently, without returning an error
 >   message unless this is required by the specification.
 
+### Well-known ports
+
+#### IANA Service Name and Transport Protocol Port Number Registry
+
+https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml
+
 
 ## Guides
 https://www.janog.gr.jp/meeting/janog54/wp-content/uploads/2024/06/janog54-showint-tsuchiya.pdf
