@@ -36,6 +36,9 @@ https://chromewebstore.google.com/detail/saml-chrome-panel/paijfdbeoenhembfhkhll
 #### SAML DevTools extension
 https://chromewebstore.google.com/detail/saml-devtools-extension/jndllhgbinhiiddokbeoeepbppdnhhio
 
+#### SAML Message Decoder
+https://chromewebstore.google.com/detail/saml-message-decoder/mpabchoaimgbdbbjjieoaeiibojelbhm
+
 ####
 
 
