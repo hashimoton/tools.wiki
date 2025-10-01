@@ -24,6 +24,21 @@ https://www.sakimura.org/2017/04/3765/
 #### SAMLとは?
 https://www.netone.co.jp/media/detail/20230323-02/
 
+#### SAML Teting Tools - Onelogin
+https://www.samltool.com/
+
+#### Docker Test SAML 2.0 Identity Provider (IdP)
+https://github.com/kristophjunge/docker-test-saml-idp
+
+#### SAML Chrome Panel
+https://chromewebstore.google.com/detail/saml-chrome-panel/paijfdbeoenhembfhkhllainmocckace
+
+#### SAML DevTools extension
+https://chromewebstore.google.com/detail/saml-devtools-extension/jndllhgbinhiiddokbeoeepbppdnhhio
+
+####
+
+
 ### TLS/SSL
 
 
