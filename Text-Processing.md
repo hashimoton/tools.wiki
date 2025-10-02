@@ -65,9 +65,29 @@ https://www.npmjs.com/package/parts-of-speech
 
 ## Data Formats
 
+### JSON
+
 #### jq
 
 https://jqlang.github.io/jq/manual/
+
+### XML
+
+#### xmllint
+
+```
+$ pacman -S msys/xmllint
+```
+
+```
+$ xmllint --format sample.xml
+```
+
+```
+$ cat sample.xml | xmllint --format -
+```
+
+### CSV
 
 #### Millar 
 
@@ -76,6 +96,16 @@ https://miller.readthedocs.io/en/latest/10min/
 #### XML、JSON、YAML変換などに便利なツールまとめ
 
 https://qiita.com/YutoYasunaga/items/c9d71438264aecfdfa9a
+
+### Base64
+
+```
+$ base64 -d b64encoded.txt
+```
+
+```
+$ cat b64encoded.txt | base64 -d -
+```
 
 ## Editors
 
