@@ -47,3 +47,10 @@ $ echo 'curl http://localhost/path/to/page' > curl.txt
 $ for i in {1..100}; do cat curl.txt ; done | parallel -P 100
 ```
 
+## MSYS2
+
+```
+$ cygpath -aw .
+$ cygpath -aw .
+C:\tools\network\browser-shortcuts
+```
