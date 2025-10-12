@@ -6,7 +6,7 @@
 ### PowerShell
 
 ```
-PS > > 8.5*2
+PS > 8.5*2
 17
 
 ```
@@ -17,3 +17,11 @@ PS > > 8.5*2
 $ echo $((8*2))
 16
 ```
+
+#### ちょっと計算したいときのオラ電卓選手権
+
+https://zenn.dev/hankei6km/articles/small-calc-for-various-purpose
+
+#### コマンドライン上で計算する方法まとめ【UNIX】【Windows】
+
+https://bashalog.c-brains.jp/17/07/06-160000.php
