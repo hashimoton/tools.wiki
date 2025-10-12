@@ -67,3 +67,7 @@ https://help.gnome.org/users/zenity/stable/index.html.ja
 $ sudo apt install zenity
 $ zenity --file-selection
 ```
+
+#### [zenity --notification でデスクトップ通知する](https://ytyaru.hatenablog.com/entry/2020/04/23/000000)
+
+https://ytyaru.hatenablog.com/entry/2020/04/23/000000
