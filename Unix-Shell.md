@@ -57,7 +57,7 @@ C:\tools\network\browser-shortcuts
 
 ## GUI
 
-### Zenity
+### Zenity / Yad
 
 #### Zenity マニュアル
 
@@ -70,4 +70,12 @@ $ zenity --file-selection
 
 #### [zenity --notification でデスクトップ通知する](https://ytyaru.hatenablog.com/entry/2020/04/23/000000)
 
-https://ytyaru.hatenablog.com/entry/2020/04/23/000000
+https://ytyaru.hatenablog.com/entry/2020/04/23/000000https://github.com/v1cont/yad
+
+#### Yad - GitHub
+
+https://github.com/v1cont/yad
+
+#### Yadメモ
+
+https://www.kabipan.com/densan/yad.html
