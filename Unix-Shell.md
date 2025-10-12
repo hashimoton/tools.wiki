@@ -54,3 +54,16 @@ $ cygpath -aw .
 $ cygpath -aw .
 C:\tools\network\browser-shortcuts
 ```
+
+## GUI
+
+### Zenity
+
+#### Zenity マニュアル
+
+https://help.gnome.org/users/zenity/stable/index.html.ja
+
+```
+$ sudo apt install zenity
+$ zenity --file-selection
+```
