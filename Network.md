@@ -133,3 +133,6 @@ https://www.iana.org/assignments/service-names-port-numbers/service-names-port-n
 
 ## Guides
 https://www.janog.gr.jp/meeting/janog54/wp-content/uploads/2024/06/janog54-showint-tsuchiya.pdf
+
+## Linux network stack
+https://zenodo.org/records/14179366
