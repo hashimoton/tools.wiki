@@ -2,17 +2,19 @@
 
 ## Project management
 
+#### 橋本善久 ゲーム開発 プロジェクトマネジメント講座
+
+https://www.jp.square-enix.com/tech/openconference/library/2011/dldata/PM/PM.pdf
+
 ## Risk management
 
 ## Error management
 
-### 中田亨
-
-#### ヒューマンエラーをどう防ぐ
+#### 中田亨 ヒューマンエラーをどう防ぐ
 
 https://slidesplayer.net/slide/11224147/
 
-#### ヒューマンエラー抑止のための理論と実践
+#### 中田亨 ヒューマンエラー抑止のための理論と実践
 
 https://www.jstage.jst.go.jp/article/safety/52/2/52_75/_article/-char/ja/
 
