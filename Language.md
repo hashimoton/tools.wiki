@@ -2,6 +2,12 @@
 
 ## Dictionaries
 
+### English
+
+#### Merriam-Webster
+
+https://www.merriam-webster.com/
+
 #### Weblio
 
 https://www.weblio.jp/
