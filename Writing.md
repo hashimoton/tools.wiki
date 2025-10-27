@@ -32,3 +32,5 @@ https://www.bunka.go.jp/seisaku/kokugo_nihongo/kokugo_shisaku/
 
 https://www.jtf.jp/pdf/jtf_style_guide.pdf
 
+#### 日本語表記ガイドラインのすすめ 
+https://heartbeats.jp/hbblog/2023/08/japanese-style-guide.html
