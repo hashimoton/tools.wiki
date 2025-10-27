@@ -1,5 +1,7 @@
 # Dictionaries
 
+See also: https://github.com/hashimoton/tools/wiki/Language
+
 # Outliners
 
 ### WorkFlowy
