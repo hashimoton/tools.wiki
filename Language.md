@@ -1,5 +1,7 @@
 # Language
 
+See also: https://github.com/hashimoton/tools/wiki/Writing
+
 ## Dictionaries
 
 ### English
