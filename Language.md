@@ -22,6 +22,9 @@ https://www.weblio.jp/
 
 https://www.deepl.com/en/translator
 
+### Transcreation
+
+https://en.wikipedia.org/wiki/Transcreation
 
 ## Culture
 
