@@ -131,6 +131,13 @@ https://www.ietf.org/rfc/rfc1958.txt
 https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml
 
 
+### Statistics
+
+#### Hurricane Electronic Internet Statistics
+
+https://bgp.he.net/report/netstats#_netstats
+
+
 ## Guides
 https://www.janog.gr.jp/meeting/janog54/wp-content/uploads/2024/06/janog54-showint-tsuchiya.pdf
 
