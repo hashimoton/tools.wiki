@@ -52,6 +52,24 @@ The profile folder is a snapshot of your activity on the browser (e.g. cookie fo
 For chrome, "--incognito" specifies the secret mode. If you don't want the secret mode, just remove the option.
 For firefox, add "-no-remote" option to your daily-use shortcut, too. With this option, the frequency of all browser process hang decreases (experience tells).
 
+
+## Translation
+
+### Live captions
+
+Chrome > Three vertical dots > Settings > Accessibility.
+Check on Live Caption.
+Check on Live Translation.
+
+When a site started playing a video, suspend it.
+Click "control your music, videos, and more icon" in the address bar.
+Click "Live caption" to enable the feature.
+Resume the video.
+
+After you close the live caption window, you can reopen it by disabling the feature and enable it again.
+
+
+
 ### References
 
 #### Chrome
