@@ -34,7 +34,16 @@ $ echo $PARAM1
 $
 ```
 
-## 
+## Files
+
+
+#### Update permission of all directories under a tree
+
+```
+find /path/to/parentdir -type d -exec chmod 755 {} +
+```
+
+## Process
 
 ### GNU Parallel
 
