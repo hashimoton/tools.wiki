@@ -159,3 +159,10 @@ https://www.janog.gr.jp/meeting/janog54/wp-content/uploads/2024/06/janog54-showi
 
 ## Linux network stack
 https://zenodo.org/records/14179366
+
+## CDN
+
+### Fastly
+
+#### Network services resource limits
+https://docs.fastly.com/products/network-services-resource-limits
