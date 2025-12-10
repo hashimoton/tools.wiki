@@ -9,6 +9,9 @@ https://ivanpesin.info/posts/2020-09-22-latencies/
 #### Peter Norvig | Approximate timing for various operations on a typical PC
 https://norvig.com/21-days.html#answers
 
+#### Gist | jboner/latency.txt
+
+https://gist.github.com/jboner/2841832
 
 ## Response times
 
