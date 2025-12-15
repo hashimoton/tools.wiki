@@ -30,6 +30,10 @@ https://en.wikipedia.org/wiki/Simple_Sabotage_Field_Manual
 
 https://www.cia.gov/static/5c875f3ec660e092cf893f60b4a288df/SimpleSabotage.pdf
 
+#### 社会的手抜き
+
+https://ja.wikipedia.org/wiki/%E7%A4%BE%E4%BC%9A%E7%9A%84%E6%89%8B%E6%8A%9C%E3%81%8D
+
 ## Roles
 
 ### Incident Commander
