@@ -8,6 +8,26 @@
 
 https://semver.org/spec/v2.0.0.html
 
+#### NPM versioning
+
+https://docs.npmjs.com/about-semantic-versioning
+
+https://docs.npmjs.com/cli/v10/configuring-npm/package-json#dependencies
+
+### Rapid Release
+ 
+#### Chorme's announcement
+ 
+https://blog.chromium.org/2010/07/release-early-release-often.html
+
+#### Firefox Release Calendar
+
+https://wiki.mozilla.org/index.php?title=Release_Management/Calendar&redirect=no
+
+### Hyrum's Law ((ハイラムの法則)
+
+https://www.hyrumslaw.com/
+
 ### Feature Flag
 
 #### Guide
