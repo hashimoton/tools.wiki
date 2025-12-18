@@ -26,7 +26,13 @@ https://wiki.mozilla.org/index.php?title=Release_Management/Calendar&redirect=no
 
 ### Calendar Versioning (CalVer)
 
+#### CalVer description
+
 https://calver.org/
+
+#### Ubuntu release cycle
+
+https://ubuntu.com/about/release-cycle
 
 ### Hyrum's Law ((ハイラムの法則)
 
