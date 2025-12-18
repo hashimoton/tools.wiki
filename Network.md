@@ -94,6 +94,13 @@ func main() {
 }
 ```
 
+### HTTP History
+
+#### Roy Fielding interview
+
+https://experienceleague.adobe.com/en/docs/events/adobe-developers-live-recordings/2021/feb2021/http-how-started-going
+
+
 ## DNS
 
 ### DNS Propagation Checker
