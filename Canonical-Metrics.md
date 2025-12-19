@@ -29,3 +29,10 @@ https://www.inc.com/anne-gherini/why-your-bad-data-is-creating-a-3-trillion-prob
 
 #### forbes | Flying Blind: How Bad Data Undermines Business
 https://www.forbes.com/councils/forbestechcouncil/2021/10/14/flying-blind-how-bad-data-undermines-business/
+
+### Source of Truth (SOT)
+
+#### Kyligence | What is the Source of Truth, and Why is it Important?
+
+https://kyligence.io/blog/what-is-the-source-of-truth-and-why-is-it-important/
+
