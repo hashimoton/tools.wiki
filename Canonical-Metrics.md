@@ -27,3 +27,5 @@ https://community.sap.com/t5/technology-blog-posts-by-sap/bad-data-costs-the-u-s
 #### Inc. | You’re Approaching Data Wrong–and It’s Costing the U.S. $3 Trillion
 https://www.inc.com/anne-gherini/why-your-bad-data-is-creating-a-3-trillion-problem.html
 
+#### forbes | Flying Blind: How Bad Data Undermines Business
+https://www.forbes.com/councils/forbestechcouncil/2021/10/14/flying-blind-how-bad-data-undermines-business/
