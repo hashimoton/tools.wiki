@@ -23,3 +23,7 @@ https://www.nngroup.com/articles/response-times-3-important-limits/
 #### SAP comunity post | Bad Data Costs the U.S. $3 Trillion Per Year
 
 https://community.sap.com/t5/technology-blog-posts-by-sap/bad-data-costs-the-u-s-3-trillion-per-year/ba-p/13575387
+
+#### Inc. | You’re Approaching Data Wrong–and It’s Costing the U.S. $3 Trillion
+https://www.inc.com/anne-gherini/why-your-bad-data-is-creating-a-3-trillion-problem.html
+
