@@ -17,3 +17,9 @@ https://gist.github.com/jboner/2841832
 
 #### Jacob Nielsen | Response Times: The 3 Important Limits
 https://www.nngroup.com/articles/response-times-3-important-limits/
+
+## Big Data
+
+#### SAP comunity post | Bad Data Costs the U.S. $3 Trillion Per Year
+
+https://community.sap.com/t5/technology-blog-posts-by-sap/bad-data-costs-the-u-s-3-trillion-per-year/ba-p/13575387
