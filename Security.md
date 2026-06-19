@@ -174,4 +174,12 @@ closed
 $
 ---
 
+## Open source project security in AI Era 
+
+#### kernel.org | Security bugs
+https://www.kernel.org/doc/html/latest/process/security-bugs.html
+
+#### How Torvalds Wants Developers to Use AI for Kernel Security
+https://www.ghacks.net/2026/05/18/linus-torvalds-says-ai-generated-bug-reports-have-made-linux-security-mailing-list-unmanageable/
+
 
