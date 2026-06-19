@@ -39,3 +39,6 @@ https://ja.wikipedia.org/wiki/%E7%A4%BE%E4%BC%9A%E7%9A%84%E6%89%8B%E6%8A%9C%E3%8
 ### Incident Commander
 
 https://response.pagerduty.com/before/different_roles/#incident-commander-ic
+
+### コモンズの悲劇
+https://wiki.p2pfoundation.net/Elinor_Ostrom%E2%80%99s_Eight_Commons_Governance_Design_Principles
