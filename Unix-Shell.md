@@ -40,7 +40,20 @@ $
 #### Update permission of all directories under a tree
 
 ```
-find /path/to/parentdir -type d -exec chmod 755 {} +
+$ find /path/to/parentdir -type d -exec chmod 755 {} +
+```
+
+#### ls -l without user/group
+
+```
+ls ()
+{
+    if [[ "$1" == "-l" ]]; then
+        command ls -go --time-style=long-iso "$@";
+    else
+        command ls -F "$@";
+    fi
+}
 ```
 
 ## Process
