@@ -42,3 +42,6 @@ https://response.pagerduty.com/before/different_roles/#incident-commander-ic
 
 ### コモンズの悲劇
 https://wiki.p2pfoundation.net/Elinor_Ostrom%E2%80%99s_Eight_Commons_Governance_Design_Principles
+
+### ジェボンズのパラドックス
+https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%83%9C%E3%83%B3%E3%82%BA%E3%81%AE%E3%83%91%E3%83%A9%E3%83%89%E3%83%83%E3%82%AF%E3%82%B9
